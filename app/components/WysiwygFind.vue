@@ -210,7 +210,7 @@ onBeforeUnmount(() => {
   gap: 4px;
   padding: 3px 4px 3px 9px;
   border: 1px solid var(--color-line);
-  border-radius: 7px;
+  border-radius: var(--radius-custom);
   background: var(--color-surface-muted);
 }
 
@@ -229,7 +229,7 @@ input {
 
 :global(.wysiwyg .wysiwyg-match) {
   background: #fbbf2466;
-  border-radius: 2px;
+  border-radius: var(--radius-xs);
 }
 
 :global(.wysiwyg .wysiwyg-match.is-current) {

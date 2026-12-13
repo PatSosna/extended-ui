@@ -72,7 +72,7 @@
       "filter": "Hledat příkazy nebo nadpisy",
       "empty": "Žádné výsledky",
       "noHeadings": "Osnovu vytvoříte přidáním nadpisů",
-      "words": "{count} slov | {count} slovo | {count} slova | {count} slov",
+      "words": "{count} slovo | {count} slova | {count} slov",
       "reading": "Čtení na {count} min",
       "quote": "Citace",
       "selection": "Formátovat výběr",

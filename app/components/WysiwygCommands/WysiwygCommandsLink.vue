@@ -141,7 +141,7 @@ function handleSubmit() {
 
       <TextInput
         v-model="link.text"
-        :label="$t('general.title', 0)"
+        :label="$t('general.title', 1)"
         placeholder="Google"
         autofocus
         size="sm"
@@ -150,7 +150,7 @@ function handleSubmit() {
       <TextArea
         v-model="link.url"
         :mask="{ mask: /^(?!.* ).*$/ }"
-        :label="$t('general.link', 0)"
+        :label="$t('general.link', 1)"
         placeholder="https://google.com"
         size="sm"
         :tooltip-props="{ placement: 'right' }"

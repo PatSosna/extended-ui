@@ -352,7 +352,7 @@ defineExpose({ handleKey })
   padding: 5px 10px;
   font-weight: 500;
   cursor: pointer;
-  border-radius: 6px;
+  border-radius: var(--radius-md);
 }
 
 .palette-tab[aria-pressed='true'],
@@ -378,7 +378,7 @@ defineExpose({ handleKey })
   cursor: pointer;
   text-align: left;
   padding: 5px 8px;
-  border-radius: 7px;
+  border-radius: var(--radius-custom);
 }
 
 .palette-icon {
@@ -389,7 +389,7 @@ defineExpose({ handleKey })
   flex: none;
   background: var(--color-surface);
   border: 1px solid var(--color-line);
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   font-size: 16px;
 }
 

@@ -238,7 +238,7 @@ onClickOutside(panel, () => close(false), {
 <style scoped>
 .wysiwyg-tools {
   z-index: var(--zMax);
-  border-radius: 12px;
+  border-radius: var(--radius-xl);
   box-shadow:
     0 3px 8px rgb(0 0 0 / 6%),
     0 12px 36px rgb(0 0 0 / 14%);

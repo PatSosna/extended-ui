@@ -133,7 +133,7 @@ function handleSelection(value: boolean) {
     bottom: 0px;
     left: calc(var(--spacing) * 2);
     height: 3px;
-    border-radius: 0.25rem;
+    border-radius: var(--radius-sm);
     background-color: var(--kanban-column-color, var(--color-line));
     content: '';
   }
@@ -146,6 +146,8 @@ function handleSelection(value: boolean) {
     flex-shrink: 0;
     min-width: calc(var(--spacing) * 5);
     border-radius: 9999px;
+    // (a count bubble: stays round under a `corner-shape` scope, like `corner-round`)
+    corner-shape: var(--corner-shape-full, round);
     background-color: var(--color-surface);
     padding-inline: calc(var(--spacing) * 1.5);
     color: var(--color-muted);
