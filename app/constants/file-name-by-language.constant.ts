@@ -9,5 +9,7 @@ export const FILE_NAME_BY_LANGUAGE = {
   sql: 'main.sql',
   xml: 'main.xml',
   ini: 'main.ini',
+  python: 'main.py',
+  shell: 'main.sh',
   plaintext: 'main.txt',
 } as const
