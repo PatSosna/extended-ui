@@ -123,3 +123,11 @@ defineExpose({
   }
 }
 </style>
+
+<style lang="scss">
+// The fallback clone follows the pointer with `pointer-events: none`, but a child that sets `pointer-events: auto`
+// (a field's label) still takes the hit, so Sortable finds no item under the pointer and never moves the ghost
+.sortable-fallback * {
+  pointer-events: none !important;
+}
+</style>
