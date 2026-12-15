@@ -616,26 +616,8 @@ export function wysiwygMentionNode(payload: {
               }
 
               if (event.key === 'Escape') {
-                mentionActive.value = undefined
-
-                const storageId = preMentionId.value
-                preMentionId.value = undefined
-                const content = view.dom.querySelector(`span[data-id="${storageId}"]`)?.textContent ?? ''
-
-                // Replace the node with just text content of it
-                replaceElement({
-                  editor: editor.value,
-                  selector: `span[data-id="${storageId}"]`,
-                  content: '',
-                })
-
-                nextTick(() => {
-                  this.editor
-                    .chain()
-                    .focus()
-                    .insertContent(content)
-                    .run()
-                })
+                // Keep what was typed as plain text (in one transaction, so nothing else can interleave)
+                this.editor.commands.dismissPreMention()
 
                 event.preventDefault()
                 event.stopPropagation()
